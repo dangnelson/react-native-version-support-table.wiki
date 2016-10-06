@@ -1,1 +1,2 @@
-Welcome to the react-native-version-support-table wiki!
+#Future Plans
+Create prepublish npm script which pulls the needed information out of npm, iOS, & Android info and injects it into the README
